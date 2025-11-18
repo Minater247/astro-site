@@ -1,0 +1,28 @@
+---
+---
+
+<footer>
+  <div class="wrap">
+    <p>Built with Astro • Minimal JS • Demo content</p>
+    <p><small>© {new Date().getFullYear()}</small></p>
+  </div>
+</footer>
+
+<style>
+  footer {
+    border-top: 1px solid #e6e9ee;
+    background: white;
+    color: #6b7280;
+  }
+
+  .wrap {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  @media (max-width:640px){ .wrap { flex-direction: column; gap: .5rem } }
+</style>

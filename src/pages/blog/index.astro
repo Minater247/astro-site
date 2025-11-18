@@ -1,0 +1,16 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { posts } from '../../data/posts.js';
+import PostCard from '../../components/PostCard.astro';
+---
+
+<Layout title="Blog">
+  <h1>Blog</h1>
+  <p>A list of all the blog posts. This uses the postcard element.</p>
+
+  <div style="display:grid;gap:1rem;margin-top:1rem;">
+    {posts.map((p) => (
+      <PostCard post={p} />
+    ))}
+  </div>
+</Layout>

@@ -1,0 +1,19 @@
+---
+const { post } = Astro.props;
+---
+
+<article class="card">
+  <a class="inner" href={post.url}>
+    <h3>{post.title}</h3>
+    <p class="meta">{post.date} - {post.tags?.join(', ')}</p>
+    <p class="excerpt">{post.excerpt}</p>
+  </a>
+</article>
+
+<style>
+  .card { background: white; border-radius: 10px; padding: 1rem; border: 1px solid #eef2f7 }
+  .inner { text-decoration: none; color: inherit; display: block }
+  .card h3 { margin: 0 0 .25rem }
+  .meta { margin: 0; color: #6b7280; font-size: .9rem }
+  .excerpt { color: #374151 }
+</style>
